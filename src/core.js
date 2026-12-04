@@ -15,7 +15,23 @@ const ease = x => { x = clamp(x); return x * x * (3 - 2 * x); };
 const easeOut = x => 1 - Math.pow(1 - clamp(x), 3);
 const backOut = x => { x = clamp(x); const s = 1.9; return 1 + (s + 1) * Math.pow(x - 1, 3) + s * Math.pow(x - 1, 2); };
 const hash = i => { const x = Math.sin(i * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
-const bpOf = t => (t - OFF) / BEAT;
+// Beat position. With a tracked beat map (SONG_BEATS, beats.js) it follows the song's real beats, counted from the
+// first downbeat (SONG_BEATS[1]); otherwise a constant tempo from PROJECT.bpm / offset.
+const bpOf = typeof SONG_BEATS === 'undefined' ? t => (t - OFF) / BEAT : t => {
+  const B = SONG_BEATS, n = B.length;
+  if (t <= B[0]) return (t - B[0]) / (B[1] - B[0]) - 1;
+  if (t >= B[n - 1]) return n - 2 + (t - B[n - 1]) / (B[n - 1] - B[n - 2]);
+  let lo = 0, hi = n - 1; while (hi - lo > 1) { const m = (lo + hi) >> 1; if (B[m] <= t) lo = m; else hi = m; }
+  return lo - 1 + (t - B[lo]) / (B[hi] - B[lo]);
+};
+// time of beat position bp (inverse of bpOf): bar n starts at tOfBeat(4 * n)
+const tOfBeat = bp => {
+  if (typeof SONG_BEATS === 'undefined') return OFF + bp * BEAT;
+  const B = SONG_BEATS, n = B.length, i = bp + 1, k = Math.floor(i);
+  if (k < 0) return B[0] + (i) * (B[1] - B[0]);
+  if (k >= n - 1) return B[n - 1] + (i - (n - 1)) * (B[n - 1] - B[n - 2]);
+  return lerp(B[k], B[k + 1], i - k);
+};
 // Seeded by the boil frame, so linework "boils" at BOIL fps like hand-drawn animation.
 const jit = a => (random() * 2 - 1) * a;
 // Each boil drawing holds for several frames, so whatever isn't moving must draw the same until the next one. But a moving
@@ -295,6 +311,8 @@ function composite(t) {
   c.globalCompositeOperation = 'source-over'; c.globalAlpha = 1;
   c.drawImage(drawingContext.canvas, 0, 0, W, H);
   drawLetters(c);
+  if (typeof drawCaptions === 'function' && !window.LOOP && !window.NO_CAPTIONS) drawCaptions(c, t);   // karaoke lyrics, over everything
+  if (window.LOOP && window.LOOP.overlay) window.LOOP.overlay(c, t);   // a loop's own 2D labels
   c.globalCompositeOperation = 'multiply'; c.drawImage(grainC, 0, 0);
   c.globalCompositeOperation = 'source-over';
 }

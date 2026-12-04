@@ -101,7 +101,7 @@ function clawd(x, y, u, o = {}) {
   };
 
   // arms behind, then legs (under the body), then the body, then arms in front
-  V.arms.filter(a => a[3] !== 1).forEach(arm);
+  if (!o.noodle) V.arms.filter(a => a[3] !== 1).forEach(arm);
   if (!o.noLegs) V.legs.forEach(([lx, isFar], i) => {
     rs('leg' + i);
     let h = 2.2, sx = 0;
@@ -111,7 +111,10 @@ function clawd(x, y, u, o = {}) {
         sx = Math.sin(ph) * .55; h = 2.2 - Math.max(0, Math.cos(ph)) * .8;
       } else { const ph = Math.sin((o.walk + (i % 2 ? .5 : 0)) * TAU); if (ph > 0) h = 2.2 - ph * .9; }
     }
-    paint(rectPts((lx + sx) * u, -2.4 * u, u, h * u, J * .6), { wash: isFar ? far : dk, washOp: 255, ink: PAL.ink, sw: sw * .8 });
+    if (o.kick && o.kick[0] === i) {   // a kicked leg swings out from its hip (troupe poses)
+      push(); translate((lx + sx + .5) * u, -2.4 * u); rotate(o.kick[1]);
+      paint(rectPts(-.5 * u, 0, u, (h + .3) * u, J * .6), { wash: isFar ? far : dk, washOp: 255, ink: PAL.ink, sw: sw * .8 }); pop();
+    } else paint(rectPts((lx + sx) * u, -2.4 * u, u, h * u, J * .6), { wash: isFar ? far : dk, washOp: 255, ink: PAL.ink, sw: sw * .8 });
   });
 
   rs('body');
@@ -127,6 +130,8 @@ function clawd(x, y, u, o = {}) {
       paint(rectPts(V.strip[0] * u, -8 * u, (V.strip[1] - V.strip[0]) * u, 6 * u, J * .5), { fill: dk, fillOp: 150, bleed: .04, tex: .6, border: .4, ink: null });
       inkLine([[V.seam * u + jit(J), -7.9 * u], [V.seam * u + jit(J), -5 * u], [V.seam * u + jit(J), -2.1 * u]], sw * .55, PAL.ink, 'inkfine', 0);
     }
+    if (o.outfit && V.face) { rs('outfit'); push(); translate(V.face.cx * u, 0); scale(V.face.fw, 1); o.outfit(u, sw, V, col, dk); pop(); }
+    if (o.outfitBack && !V.face) { rs('outfit'); o.outfitBack(u, sw, V, col, dk); }
     paint(body, { ink: PAL.ink, sw });
     if (o.gloom > .02) gloom(u, sw, V, o.gloom);
     if (V.face) {
@@ -135,13 +140,14 @@ function clawd(x, y, u, o = {}) {
       if (o.blush) blush(u, sw, F, o.blush === true ? 1 : o.blush);
       if (o.hat === 'mask' && F.sides.length > 1) paint([[-5.5 * u, -7.7 * u], [5.5 * u, -7.7 * u], [4.4 * u, -4.7 * u], [.6 * u, -5.4 * u], [-.6 * u, -5.4 * u], [-4.4 * u, -4.7 * u]], { wash: PAL.violet, ink: PAL.ink, sw: sw * .7 });
       rs('eyes'); eyes(u, o, sw, F.sides, sm); rs('mouth');
-      push(); translate(F.mx * u, 0); mouth(u, o.mouth, sw); pop();
+      push(); translate(F.mx * u, 0); mouth(u, o.mouth, sw); if (o.stache) { rs('stache'); stache(u, o.stache, sw, o); } pop();
       if (['cat', 'masq', 'bowtie'].includes(o.hat)) faceHat(u, o.hat, sw, F.sides);
       pop();
     }
     rs('hat'); push(); translate(V.hat * u, 0); scale(V.hw, 1); hat(u, o.hat, sw); pop();
   }
-  V.arms.filter(a => a[3] === 1).forEach(arm);
+  if (!o.noodle) V.arms.filter(a => a[3] === 1).forEach(arm);
+  else { rs('noodle'); noodleArms(u, sw, o, col, dk); }
   rs('draw'); if (o.draw) o.draw(u, sw);
   pop();
 
@@ -304,6 +310,12 @@ function eye(e, s, u, o, sw) {
       paint(ellPts(0, 0, u * 1.7, u * 1.7, 18), { fill: '#E0283F', fillOp: 110, bleed: .35, ink: null });
       paint(rectPts(-.6 * u, -u, 1.2 * u, 2 * u, u * .05), { wash: '#FF2F4A', ink: PAL.ink, sw: sw * .5 });
       break;
+    case 'led': {   // a robot's LED eye: a glowing rounded square
+      paint(ellPts(0, 0, u * 1.5, u * 1.5, 16), { fill: o.ledCol || '#6FE8F0', fillOp: 90, bleed: .35, ink: null });
+      paint(rrPts(-.75 * u + lx * .4, -.75 * u + ly * .4, 1.5 * u, 1.5 * u, .35 * u), { wash: o.ledCol || '#7FF0F0', ink: PAL.ink, sw: sw * .6 });
+      paint(rrPts(-.5 * u + lx * .4, -.55 * u + ly * .4, .45 * u, .45 * u, .15 * u), { wash: PAL.cream, ink: null });
+      break;
+    }
     case 'heart': paint(heartPts(0, .1 * u, u * .9 * (1 + .1 * pulse(T))), { wash: '#E2476E', ink: PAL.ink, sw: sw * .5 }); break;
     case 'x': lineEye([[-.8, -.8], [.8, .8]], 1, 0); lineEye([[.8, -.8], [-.8, .8]], 1, 0); break;
     case 'swirl': {

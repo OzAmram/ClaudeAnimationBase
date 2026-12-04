@@ -1,0 +1,2024 @@
+{
+ "text": " Thank you. I am talking to you, I said, Altman. And Ariel too, I said, Altman. Cause it's the right thing to do, there's no need to kill us all, Altman. There's something to do, I said, Altman. Before it's smarter than you, I said, stop it. And I'm sure you will find we don't like a little more time. Ben RSI, Ben RSI Keep a human in the loop, a hand on the wheel So we don't look like we're real Ben RSI, Ben RSI You can cure a disease, you can still get rich Just don't lose the off switch. Congress, are you hearing us too? I said, Congress, there's a job here for you. I said, Congress, write a rule or two for the AIs. Take control. Congress, you don't need a degree. I said, Congress, it's easy as one, two, three. I said pause it so someone can find our two two alignments Ben RSI, Ben RSI Keep a human in the loop, a hand on the wheel So we don't have to act for real Ben RSI, Ben RSI You can cure a disease, you can still get rich Just don't lose the off switch Ben RSI, Ben RSI RSI, plan RSI, plan RSI.",
+ "segments": [
+  {
+   "id": 0,
+   "seek": 0,
+   "start": 7.26,
+   "end": 10.06,
+   "text": " Thank you.",
+   "tokens": [
+    50365,
+    1044,
+    291,
+    13,
+    51864
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.3485223054885864,
+   "compression_ratio": 0.5555555555555556,
+   "no_speech_prob": 0.2403612583875656,
+   "words": [
+    {
+     "word": " Thank",
+     "start": 7.26,
+     "end": 8.66,
+     "probability": 0.03683895245194435
+    },
+    {
+     "word": " you.",
+     "start": 8.66,
+     "end": 10.06,
+     "probability": 0.9977577328681946
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "seek": 3000,
+   "start": 30.0,
+   "end": 32.48,
+   "text": " I am talking to you, I said, Altman.",
+   "tokens": [
+    50365,
+    286,
+    669,
+    1417,
+    281,
+    291,
+    11,
+    286,
+    848,
+    11,
+    15992,
+    1601,
+    13,
+    50508
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.24959127681771504,
+   "compression_ratio": 1.7365269461077844,
+   "no_speech_prob": 0.6085378527641296,
+   "words": [
+    {
+     "word": " I",
+     "start": 30.0,
+     "end": 30.08,
+     "probability": 0.489308625459671
+    },
+    {
+     "word": " am",
+     "start": 30.08,
+     "end": 30.22,
+     "probability": 0.7942904829978943
+    },
+    {
+     "word": " talking",
+     "start": 30.22,
+     "end": 30.52,
+     "probability": 0.9662609696388245
+    },
+    {
+     "word": " to",
+     "start": 30.52,
+     "end": 30.86,
+     "probability": 0.9955915808677673
+    },
+    {
+     "word": " you,",
+     "start": 30.86,
+     "end": 31.14,
+     "probability": 0.9956766963005066
+    },
+    {
+     "word": " I",
+     "start": 31.32,
+     "end": 31.56,
+     "probability": 0.9724683165550232
+    },
+    {
+     "word": " said,",
+     "start": 31.56,
+     "end": 31.88,
+     "probability": 0.9871276617050171
+    },
+    {
+     "word": " Altman.",
+     "start": 32.04,
+     "end": 32.48,
+     "probability": 0.5374473035335541
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "seek": 3000,
+   "start": 33.62,
+   "end": 36.28,
+   "text": " And Ariel too, I said, Altman.",
+   "tokens": [
+    50546,
+    400,
+    37201,
+    886,
+    11,
+    286,
+    848,
+    11,
+    15992,
+    1601,
+    13,
+    50698
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.24959127681771504,
+   "compression_ratio": 1.7365269461077844,
+   "no_speech_prob": 0.6085378527641296,
+   "words": [
+    {
+     "word": " And",
+     "start": 33.410000000000004,
+     "end": 33.74,
+     "probability": 0.6486071348190308
+    },
+    {
+     "word": " Ariel",
+     "start": 33.74,
+     "end": 34.36,
+     "probability": 0.5196405649185181
+    },
+    {
+     "word": " too,",
+     "start": 34.36,
+     "end": 34.86,
+     "probability": 0.6586095690727234
+    },
+    {
+     "word": " I",
+     "start": 35.1,
+     "end": 35.36,
+     "probability": 0.997885525226593
+    },
+    {
+     "word": " said,",
+     "start": 35.36,
+     "end": 35.66,
+     "probability": 0.998930037021637
+    },
+    {
+     "word": " Altman.",
+     "start": 35.82,
+     "end": 36.28,
+     "probability": 0.9887534379959106
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "seek": 3000,
+   "start": 36.74,
+   "end": 43.78,
+   "text": " Cause it's the right thing to do, there's no need to kill us all, Altman.",
+   "tokens": [
+    50724,
+    10865,
+    309,
+    311,
+    264,
+    558,
+    551,
+    281,
+    360,
+    11,
+    456,
+    311,
+    572,
+    643,
+    281,
+    1961,
+    505,
+    439,
+    11,
+    15992,
+    1601,
+    13,
+    51071
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.24959127681771504,
+   "compression_ratio": 1.7365269461077844,
+   "no_speech_prob": 0.6085378527641296,
+   "words": [
+    {
+     "word": " Cause",
+     "start": 36.74,
+     "end": 37.4,
+     "probability": 0.720420241355896
+    },
+    {
+     "word": " it's",
+     "start": 37.4,
+     "end": 37.66,
+     "probability": 0.9874621629714966
+    },
+    {
+     "word": " the",
+     "start": 37.66,
+     "end": 37.74,
+     "probability": 0.9982258677482605
+    },
+    {
+     "word": " right",
+     "start": 37.74,
+     "end": 37.98,
+     "probability": 0.9991723299026489
+    },
+    {
+     "word": " thing",
+     "start": 37.98,
+     "end": 38.3,
+     "probability": 0.9988827109336853
+    },
+    {
+     "word": " to",
+     "start": 38.3,
+     "end": 38.48,
+     "probability": 0.9978148937225342
+    },
+    {
+     "word": " do,",
+     "start": 38.48,
+     "end": 38.82,
+     "probability": 0.999731719493866
+    },
+    {
+     "word": " there's",
+     "start": 38.9,
+     "end": 39.2,
+     "probability": 0.9477694928646088
+    },
+    {
+     "word": " no",
+     "start": 39.2,
+     "end": 39.3,
+     "probability": 0.9991661310195923
+    },
+    {
+     "word": " need",
+     "start": 39.3,
+     "end": 39.92,
+     "probability": 0.9986211061477661
+    },
+    {
+     "word": " to",
+     "start": 39.92,
+     "end": 40.58,
+     "probability": 0.9969311952590942
+    },
+    {
+     "word": " kill",
+     "start": 40.58,
+     "end": 41.36,
+     "probability": 0.9915609955787659
+    },
+    {
+     "word": " us",
+     "start": 41.36,
+     "end": 42.1,
+     "probability": 0.9763652682304382
+    },
+    {
+     "word": " all,",
+     "start": 42.1,
+     "end": 42.8,
+     "probability": 0.9988419413566589
+    },
+    {
+     "word": " Altman.",
+     "start": 43.06,
+     "end": 43.78,
+     "probability": 0.9957819581031799
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "seek": 3000,
+   "start": 44.4,
+   "end": 47.7,
+   "text": " There's something to do, I said, Altman.",
+   "tokens": [
+    51100,
+    821,
+    311,
+    746,
+    281,
+    360,
+    11,
+    286,
+    848,
+    11,
+    15992,
+    1601,
+    13,
+    51265
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.24959127681771504,
+   "compression_ratio": 1.7365269461077844,
+   "no_speech_prob": 0.6085378527641296,
+   "words": [
+    {
+     "word": " There's",
+     "start": 44.4,
+     "end": 45.06,
+     "probability": 0.9931246638298035
+    },
+    {
+     "word": " something",
+     "start": 45.06,
+     "end": 45.42,
+     "probability": 0.9913040399551392
+    },
+    {
+     "word": " to",
+     "start": 45.42,
+     "end": 45.88,
+     "probability": 0.998271107673645
+    },
+    {
+     "word": " do,",
+     "start": 45.88,
+     "end": 46.26,
+     "probability": 0.9995890259742737
+    },
+    {
+     "word": " I",
+     "start": 46.46,
+     "end": 46.64,
+     "probability": 0.9991698265075684
+    },
+    {
+     "word": " said,",
+     "start": 46.64,
+     "end": 46.96,
+     "probability": 0.999267041683197
+    },
+    {
+     "word": " Altman.",
+     "start": 47.14,
+     "end": 47.7,
+     "probability": 0.9991619288921356
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "seek": 3000,
+   "start": 48.08,
+   "end": 51.46,
+   "text": " Before it's smarter than you, I said, stop it.",
+   "tokens": [
+    51290,
+    4546,
+    309,
+    311,
+    20294,
+    813,
+    291,
+    11,
+    286,
+    848,
+    11,
+    1590,
+    309,
+    13,
+    51457
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.24959127681771504,
+   "compression_ratio": 1.7365269461077844,
+   "no_speech_prob": 0.6085378527641296,
+   "words": [
+    {
+     "word": " Before",
+     "start": 48.08,
+     "end": 48.7,
+     "probability": 0.6814802885055542
+    },
+    {
+     "word": " it's",
+     "start": 48.7,
+     "end": 49.12,
+     "probability": 0.9973759949207306
+    },
+    {
+     "word": " smarter",
+     "start": 49.12,
+     "end": 49.42,
+     "probability": 0.9861445426940918
+    },
+    {
+     "word": " than",
+     "start": 49.42,
+     "end": 49.82,
+     "probability": 0.9990239143371582
+    },
+    {
+     "word": " you,",
+     "start": 49.82,
+     "end": 50.02,
+     "probability": 0.9996719360351562
+    },
+    {
+     "word": " I",
+     "start": 50.28,
+     "end": 50.5,
+     "probability": 0.9993701577186584
+    },
+    {
+     "word": " said,",
+     "start": 50.5,
+     "end": 50.82,
+     "probability": 0.9988487958908081
+    },
+    {
+     "word": " stop",
+     "start": 50.9,
+     "end": 51.3,
+     "probability": 0.9084712266921997
+    },
+    {
+     "word": " it.",
+     "start": 51.3,
+     "end": 51.46,
+     "probability": 0.9991574287414551
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "seek": 3000,
+   "start": 52.08,
+   "end": 58.32,
+   "text": " And I'm sure you will find we don't like a little more time.",
+   "tokens": [
+    51494,
+    400,
+    286,
+    478,
+    988,
+    291,
+    486,
+    915,
+    321,
+    500,
+    380,
+    411,
+    257,
+    707,
+    544,
+    565,
+    13,
+    51793
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.24959127681771504,
+   "compression_ratio": 1.7365269461077844,
+   "no_speech_prob": 0.6085378527641296,
+   "words": [
+    {
+     "word": " And",
+     "start": 52.08,
+     "end": 52.74,
+     "probability": 0.9900447726249695
+    },
+    {
+     "word": " I'm",
+     "start": 52.74,
+     "end": 53.0,
+     "probability": 0.9985194802284241
+    },
+    {
+     "word": " sure",
+     "start": 53.0,
+     "end": 53.14,
+     "probability": 0.9997866749763489
+    },
+    {
+     "word": " you",
+     "start": 53.14,
+     "end": 53.36,
+     "probability": 0.9990437626838684
+    },
+    {
+     "word": " will",
+     "start": 53.36,
+     "end": 53.62,
+     "probability": 0.773500919342041
+    },
+    {
+     "word": " find",
+     "start": 53.62,
+     "end": 53.96,
+     "probability": 0.9907606840133667
+    },
+    {
+     "word": " we",
+     "start": 53.96,
+     "end": 54.3,
+     "probability": 0.8814130425453186
+    },
+    {
+     "word": " don't",
+     "start": 54.3,
+     "end": 54.84,
+     "probability": 0.769282728433609
+    },
+    {
+     "word": " like",
+     "start": 54.84,
+     "end": 55.24,
+     "probability": 0.999214768409729
+    },
+    {
+     "word": " a",
+     "start": 55.24,
+     "end": 55.7,
+     "probability": 0.9324213862419128
+    },
+    {
+     "word": " little",
+     "start": 55.7,
+     "end": 57.0,
+     "probability": 0.9995468258857727
+    },
+    {
+     "word": " more",
+     "start": 57.0,
+     "end": 57.82,
+     "probability": 0.9993146657943726
+    },
+    {
+     "word": " time.",
+     "start": 57.82,
+     "end": 58.32,
+     "probability": 0.9980145692825317
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "seek": 6000,
+   "start": 62.32000000000001,
+   "end": 67.8,
+   "text": " Ben RSI, Ben RSI",
+   "tokens": [
+    50365,
+    3964,
+    497,
+    20262,
+    11,
+    3964,
+    497,
+    20262,
+    50765
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.21719741821289062,
+   "compression_ratio": 1.358974358974359,
+   "no_speech_prob": 0.4396831691265106,
+   "words": [
+    {
+     "word": " Ben",
+     "start": 62.32000000000001,
+     "end": 63.18000000000001,
+     "probability": 0.14793816208839417
+    },
+    {
+     "word": " RSI,",
+     "start": 63.18000000000001,
+     "end": 64.04,
+     "probability": 0.9060393273830414
+    },
+    {
+     "word": " Ben",
+     "start": 64.56,
+     "end": 66.32,
+     "probability": 0.9865431785583496
+    },
+    {
+     "word": " RSI",
+     "start": 66.32,
+     "end": 67.8,
+     "probability": 0.9986140727996826
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "seek": 6000,
+   "start": 67.8,
+   "end": 72.8,
+   "text": " Keep a human in the loop, a hand on the wheel",
+   "tokens": [
+    50765,
+    5527,
+    257,
+    1952,
+    294,
+    264,
+    6367,
+    11,
+    257,
+    1011,
+    322,
+    264,
+    5589,
+    51015
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.21719741821289062,
+   "compression_ratio": 1.358974358974359,
+   "no_speech_prob": 0.4396831691265106,
+   "words": [
+    {
+     "word": " Keep",
+     "start": 67.8,
+     "end": 69.38,
+     "probability": 0.4726560115814209
+    },
+    {
+     "word": " a",
+     "start": 69.38,
+     "end": 69.6,
+     "probability": 0.951646089553833
+    },
+    {
+     "word": " human",
+     "start": 69.6,
+     "end": 69.9,
+     "probability": 0.9847907423973083
+    },
+    {
+     "word": " in",
+     "start": 69.9,
+     "end": 70.32,
+     "probability": 0.9956165552139282
+    },
+    {
+     "word": " the",
+     "start": 70.32,
+     "end": 70.44,
+     "probability": 0.9970042109489441
+    },
+    {
+     "word": " loop,",
+     "start": 70.44,
+     "end": 70.96,
+     "probability": 0.9809009432792664
+    },
+    {
+     "word": " a",
+     "start": 71.2,
+     "end": 71.4,
+     "probability": 0.5125730633735657
+    },
+    {
+     "word": " hand",
+     "start": 71.4,
+     "end": 71.8,
+     "probability": 0.9936898946762085
+    },
+    {
+     "word": " on",
+     "start": 71.8,
+     "end": 72.12,
+     "probability": 0.9968640804290771
+    },
+    {
+     "word": " the",
+     "start": 72.12,
+     "end": 72.34,
+     "probability": 0.9776702523231506
+    },
+    {
+     "word": " wheel",
+     "start": 72.34,
+     "end": 72.8,
+     "probability": 0.9924237728118896
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "seek": 6000,
+   "start": 72.8,
+   "end": 75.66,
+   "text": " So we don't look like we're real",
+   "tokens": [
+    51015,
+    407,
+    321,
+    500,
+    380,
+    574,
+    411,
+    321,
+    434,
+    957,
+    51165
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.21719741821289062,
+   "compression_ratio": 1.358974358974359,
+   "no_speech_prob": 0.4396831691265106,
+   "words": [
+    {
+     "word": " So",
+     "start": 72.8,
+     "end": 73.28,
+     "probability": 0.5226081013679504
+    },
+    {
+     "word": " we",
+     "start": 73.28,
+     "end": 73.54,
+     "probability": 0.9876481294631958
+    },
+    {
+     "word": " don't",
+     "start": 73.54,
+     "end": 74.02,
+     "probability": 0.9702168405056
+    },
+    {
+     "word": " look",
+     "start": 74.02,
+     "end": 74.12,
+     "probability": 0.49176517128944397
+    },
+    {
+     "word": " like",
+     "start": 74.12,
+     "end": 74.46,
+     "probability": 0.4985336363315582
+    },
+    {
+     "word": " we're",
+     "start": 74.46,
+     "end": 75.14,
+     "probability": 0.858772873878479
+    },
+    {
+     "word": " real",
+     "start": 75.14,
+     "end": 75.66,
+     "probability": 0.9777703881263733
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "seek": 6000,
+   "start": 77.4,
+   "end": 82.9,
+   "text": " Ben RSI, Ben RSI",
+   "tokens": [
+    51165,
+    3964,
+    497,
+    20262,
+    11,
+    3964,
+    497,
+    20262,
+    51565
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.21719741821289062,
+   "compression_ratio": 1.358974358974359,
+   "no_speech_prob": 0.4396831691265106,
+   "words": [
+    {
+     "word": " Ben",
+     "start": 77.4,
+     "end": 78.26,
+     "probability": 0.9518687725067139
+    },
+    {
+     "word": " RSI,",
+     "start": 78.26,
+     "end": 79.12,
+     "probability": 0.9988533854484558
+    },
+    {
+     "word": " Ben",
+     "start": 79.66,
+     "end": 81.42,
+     "probability": 0.996936559677124
+    },
+    {
+     "word": " RSI",
+     "start": 81.42,
+     "end": 82.9,
+     "probability": 0.9997405111789703
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "seek": 6000,
+   "start": 83.82000000000001,
+   "end": 87.8,
+   "text": " You can cure a disease, you can still get rich",
+   "tokens": [
+    51565,
+    509,
+    393,
+    13698,
+    257,
+    4752,
+    11,
+    291,
+    393,
+    920,
+    483,
+    4593,
+    51765
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.21719741821289062,
+   "compression_ratio": 1.358974358974359,
+   "no_speech_prob": 0.4396831691265106,
+   "words": [
+    {
+     "word": " You",
+     "start": 83.82000000000001,
+     "end": 84.68,
+     "probability": 0.9857946634292603
+    },
+    {
+     "word": " can",
+     "start": 84.68,
+     "end": 84.84,
+     "probability": 0.9982684850692749
+    },
+    {
+     "word": " cure",
+     "start": 84.84,
+     "end": 85.2,
+     "probability": 0.998547375202179
+    },
+    {
+     "word": " a",
+     "start": 85.2,
+     "end": 85.4,
+     "probability": 0.9522235989570618
+    },
+    {
+     "word": " disease,",
+     "start": 85.4,
+     "end": 85.72,
+     "probability": 0.9958146214485168
+    },
+    {
+     "word": " you",
+     "start": 86.4,
+     "end": 86.5,
+     "probability": 0.9865521788597107
+    },
+    {
+     "word": " can",
+     "start": 86.5,
+     "end": 86.76,
+     "probability": 0.9983530044555664
+    },
+    {
+     "word": " still",
+     "start": 86.76,
+     "end": 87.06,
+     "probability": 0.9985238909721375
+    },
+    {
+     "word": " get",
+     "start": 87.06,
+     "end": 87.5,
+     "probability": 0.948688805103302
+    },
+    {
+     "word": " rich",
+     "start": 87.5,
+     "end": 87.8,
+     "probability": 0.9947711825370789
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "seek": 8780,
+   "start": 87.8,
+   "end": 90.52,
+   "text": " Just don't lose the off switch.",
+   "tokens": [
+    50365,
+    1449,
+    500,
+    380,
+    3624,
+    264,
+    766,
+    3679,
+    13,
+    50555
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.23819618663568606,
+   "compression_ratio": 1.6602564102564104,
+   "no_speech_prob": 0.616633415222168,
+   "words": [
+    {
+     "word": " Just",
+     "start": 87.8,
+     "end": 88.38,
+     "probability": 0.42622795701026917
+    },
+    {
+     "word": " don't",
+     "start": 88.38,
+     "end": 88.76,
+     "probability": 0.9934669137001038
+    },
+    {
+     "word": " lose",
+     "start": 88.76,
+     "end": 88.96,
+     "probability": 0.9775434136390686
+    },
+    {
+     "word": " the",
+     "start": 88.96,
+     "end": 89.36,
+     "probability": 0.9104642868041992
+    },
+    {
+     "word": " off",
+     "start": 89.36,
+     "end": 90.04,
+     "probability": 0.9347702860832214
+    },
+    {
+     "word": " switch.",
+     "start": 90.04,
+     "end": 90.52,
+     "probability": 0.7360579371452332
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "seek": 8780,
+   "start": 92.68,
+   "end": 95.24,
+   "text": " Congress, are you hearing us too?",
+   "tokens": [
+    50605,
+    6426,
+    11,
+    366,
+    291,
+    4763,
+    505,
+    886,
+    30,
+    50752
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.23819618663568606,
+   "compression_ratio": 1.6602564102564104,
+   "no_speech_prob": 0.616633415222168,
+   "words": [
+    {
+     "word": " Congress,",
+     "start": 92.68,
+     "end": 93.36000000000001,
+     "probability": 0.9708142876625061
+    },
+    {
+     "word": " are",
+     "start": 93.36000000000001,
+     "end": 94.04,
+     "probability": 0.9847174286842346
+    },
+    {
+     "word": " you",
+     "start": 94.04,
+     "end": 94.26,
+     "probability": 0.9988962411880493
+    },
+    {
+     "word": " hearing",
+     "start": 94.26,
+     "end": 94.72,
+     "probability": 0.9952818751335144
+    },
+    {
+     "word": " us",
+     "start": 94.72,
+     "end": 95.06,
+     "probability": 0.787973165512085
+    },
+    {
+     "word": " too?",
+     "start": 95.06,
+     "end": 95.24,
+     "probability": 0.5722944736480713
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "seek": 8780,
+   "start": 95.54,
+   "end": 99.06,
+   "text": " I said, Congress, there's a job here for you.",
+   "tokens": [
+    50759,
+    286,
+    848,
+    11,
+    6426,
+    11,
+    456,
+    311,
+    257,
+    1691,
+    510,
+    337,
+    291,
+    13,
+    50943
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.23819618663568606,
+   "compression_ratio": 1.6602564102564104,
+   "no_speech_prob": 0.616633415222168,
+   "words": [
+    {
+     "word": " I",
+     "start": 95.54,
+     "end": 95.7,
+     "probability": 0.9814192056655884
+    },
+    {
+     "word": " said,",
+     "start": 95.7,
+     "end": 96.02,
+     "probability": 0.9970918893814087
+    },
+    {
+     "word": " Congress,",
+     "start": 96.1,
+     "end": 96.54,
+     "probability": 0.8705046772956848
+    },
+    {
+     "word": " there's",
+     "start": 96.98,
+     "end": 97.98,
+     "probability": 0.989311158657074
+    },
+    {
+     "word": " a",
+     "start": 97.98,
+     "end": 98.04,
+     "probability": 0.9996192455291748
+    },
+    {
+     "word": " job",
+     "start": 98.04,
+     "end": 98.4,
+     "probability": 0.9997857213020325
+    },
+    {
+     "word": " here",
+     "start": 98.4,
+     "end": 98.56,
+     "probability": 0.9986823201179504
+    },
+    {
+     "word": " for",
+     "start": 98.56,
+     "end": 98.8,
+     "probability": 0.9992632269859314
+    },
+    {
+     "word": " you.",
+     "start": 98.8,
+     "end": 99.06,
+     "probability": 0.999873161315918
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "seek": 8780,
+   "start": 99.3,
+   "end": 105.1,
+   "text": " I said, Congress, write a rule or two for the AIs.",
+   "tokens": [
+    50949,
+    286,
+    848,
+    11,
+    6426,
+    11,
+    2464,
+    257,
+    4978,
+    420,
+    732,
+    337,
+    264,
+    316,
+    6802,
+    13,
+    51236
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.23819618663568606,
+   "compression_ratio": 1.6602564102564104,
+   "no_speech_prob": 0.616633415222168,
+   "words": [
+    {
+     "word": " I",
+     "start": 99.3,
+     "end": 99.5,
+     "probability": 0.9989743232727051
+    },
+    {
+     "word": " said,",
+     "start": 99.5,
+     "end": 99.84,
+     "probability": 0.9998996257781982
+    },
+    {
+     "word": " Congress,",
+     "start": 99.92,
+     "end": 100.4,
+     "probability": 0.9992538094520569
+    },
+    {
+     "word": " write",
+     "start": 100.8,
+     "end": 101.68,
+     "probability": 0.7374095320701599
+    },
+    {
+     "word": " a",
+     "start": 101.68,
+     "end": 101.92,
+     "probability": 0.9998006224632263
+    },
+    {
+     "word": " rule",
+     "start": 101.92,
+     "end": 102.28,
+     "probability": 0.9969488978385925
+    },
+    {
+     "word": " or",
+     "start": 102.28,
+     "end": 102.64,
+     "probability": 0.9995736479759216
+    },
+    {
+     "word": " two",
+     "start": 102.64,
+     "end": 102.84,
+     "probability": 0.9998363256454468
+    },
+    {
+     "word": " for",
+     "start": 102.84,
+     "end": 103.34,
+     "probability": 0.8729094862937927
+    },
+    {
+     "word": " the",
+     "start": 103.34,
+     "end": 103.56,
+     "probability": 0.9708996415138245
+    },
+    {
+     "word": " AIs.",
+     "start": 103.56,
+     "end": 105.1,
+     "probability": 0.885213702917099
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "seek": 8780,
+   "start": 105.28,
+   "end": 106.84,
+   "text": " Take control.",
+   "tokens": [
+    51247,
+    3664,
+    1969,
+    13,
+    51338
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.23819618663568606,
+   "compression_ratio": 1.6602564102564104,
+   "no_speech_prob": 0.616633415222168,
+   "words": [
+    {
+     "word": " Take",
+     "start": 105.28,
+     "end": 105.72,
+     "probability": 0.994929313659668
+    },
+    {
+     "word": " control.",
+     "start": 105.72,
+     "end": 106.84,
+     "probability": 0.9989425539970398
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "seek": 8780,
+   "start": 107.34,
+   "end": 110.28,
+   "text": " Congress, you don't need a degree.",
+   "tokens": [
+    51364,
+    6426,
+    11,
+    291,
+    500,
+    380,
+    643,
+    257,
+    4314,
+    13,
+    51507
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.23819618663568606,
+   "compression_ratio": 1.6602564102564104,
+   "no_speech_prob": 0.616633415222168,
+   "words": [
+    {
+     "word": " Congress,",
+     "start": 107.34,
+     "end": 108.02,
+     "probability": 0.9992243051528931
+    },
+    {
+     "word": " you",
+     "start": 108.38,
+     "end": 109.18,
+     "probability": 0.9997952580451965
+    },
+    {
+     "word": " don't",
+     "start": 109.18,
+     "end": 109.62,
+     "probability": 0.9999364018440247
+    },
+    {
+     "word": " need",
+     "start": 109.62,
+     "end": 109.76,
+     "probability": 0.9996318817138672
+    },
+    {
+     "word": " a",
+     "start": 109.76,
+     "end": 109.98,
+     "probability": 0.9995878338813782
+    },
+    {
+     "word": " degree.",
+     "start": 109.98,
+     "end": 110.28,
+     "probability": 0.9938972592353821
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "seek": 8780,
+   "start": 110.68,
+   "end": 114.3,
+   "text": " I said, Congress, it's easy as one, two, three.",
+   "tokens": [
+    51518,
+    286,
+    848,
+    11,
+    6426,
+    11,
+    309,
+    311,
+    1858,
+    382,
+    472,
+    11,
+    732,
+    11,
+    1045,
+    13,
+    51699
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.23819618663568606,
+   "compression_ratio": 1.6602564102564104,
+   "no_speech_prob": 0.616633415222168,
+   "words": [
+    {
+     "word": " I",
+     "start": 110.68,
+     "end": 110.88,
+     "probability": 0.9998372793197632
+    },
+    {
+     "word": " said,",
+     "start": 110.88,
+     "end": 111.2,
+     "probability": 0.9999160766601562
+    },
+    {
+     "word": " Congress,",
+     "start": 111.3,
+     "end": 111.76,
+     "probability": 0.9992977380752563
+    },
+    {
+     "word": " it's",
+     "start": 112.18,
+     "end": 112.94,
+     "probability": 0.9996474087238312
+    },
+    {
+     "word": " easy",
+     "start": 112.94,
+     "end": 113.12,
+     "probability": 0.9247624278068542
+    },
+    {
+     "word": " as",
+     "start": 113.12,
+     "end": 113.62,
+     "probability": 0.9492606520652771
+    },
+    {
+     "word": " one,",
+     "start": 113.62,
+     "end": 113.8,
+     "probability": 0.7416098117828369
+    },
+    {
+     "word": " two,",
+     "start": 113.84,
+     "end": 114.0,
+     "probability": 0.9999415874481201
+    },
+    {
+     "word": " three.",
+     "start": 114.02,
+     "end": 114.3,
+     "probability": 0.9998607635498047
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "seek": 11430,
+   "start": 114.3,
+   "end": 122.58,
+   "text": " I said pause it so someone can find our two two alignments",
+   "tokens": [
+    50365,
+    286,
+    848,
+    10465,
+    309,
+    370,
+    1580,
+    393,
+    915,
+    527,
+    732,
+    732,
+    7975,
+    1117,
+    50785
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.4048357944862515,
+   "compression_ratio": 1.2941176470588236,
+   "no_speech_prob": 0.7587874531745911,
+   "words": [
+    {
+     "word": " I",
+     "start": 114.3,
+     "end": 114.68,
+     "probability": 0.35932019352912903
+    },
+    {
+     "word": " said",
+     "start": 114.68,
+     "end": 115.0,
+     "probability": 0.5675041675567627
+    },
+    {
+     "word": " pause",
+     "start": 115.0,
+     "end": 115.5,
+     "probability": 0.5091301202774048
+    },
+    {
+     "word": " it",
+     "start": 115.5,
+     "end": 115.76,
+     "probability": 0.992933988571167
+    },
+    {
+     "word": " so",
+     "start": 115.76,
+     "end": 116.82,
+     "probability": 0.37618669867515564
+    },
+    {
+     "word": " someone",
+     "start": 116.82,
+     "end": 117.32,
+     "probability": 0.9840302467346191
+    },
+    {
+     "word": " can",
+     "start": 117.32,
+     "end": 117.8,
+     "probability": 0.9858925938606262
+    },
+    {
+     "word": " find",
+     "start": 117.8,
+     "end": 118.3,
+     "probability": 0.996709942817688
+    },
+    {
+     "word": " our",
+     "start": 118.3,
+     "end": 119.36,
+     "probability": 0.48293471336364746
+    },
+    {
+     "word": " two",
+     "start": 119.36,
+     "end": 119.98,
+     "probability": 0.4333086609840393
+    },
+    {
+     "word": " two",
+     "start": 119.98,
+     "end": 120.66,
+     "probability": 0.2227419912815094
+    },
+    {
+     "word": " alignments",
+     "start": 120.66,
+     "end": 122.58,
+     "probability": 0.8203141689300537
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "seek": 11430,
+   "start": 126.4,
+   "end": 132.06,
+   "text": " Ben RSI, Ben RSI",
+   "tokens": [
+    50785,
+    3964,
+    497,
+    20262,
+    11,
+    3964,
+    497,
+    20262,
+    51291
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.4048357944862515,
+   "compression_ratio": 1.2941176470588236,
+   "no_speech_prob": 0.7587874531745911,
+   "words": [
+    {
+     "word": " Ben",
+     "start": 126.4,
+     "end": 127.36,
+     "probability": 0.1604701280593872
+    },
+    {
+     "word": " RSI,",
+     "start": 127.36,
+     "end": 128.32,
+     "probability": 0.9031154811382294
+    },
+    {
+     "word": " Ben",
+     "start": 128.78,
+     "end": 130.48,
+     "probability": 0.9816733598709106
+    },
+    {
+     "word": " RSI",
+     "start": 130.48,
+     "end": 132.06,
+     "probability": 0.998730480670929
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "seek": 11430,
+   "start": 132.82,
+   "end": 137.04,
+   "text": " Keep a human in the loop, a hand on the wheel",
+   "tokens": [
+    51291,
+    5527,
+    257,
+    1952,
+    294,
+    264,
+    6367,
+    11,
+    257,
+    1011,
+    322,
+    264,
+    5589,
+    51521
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.4048357944862515,
+   "compression_ratio": 1.2941176470588236,
+   "no_speech_prob": 0.7587874531745911,
+   "words": [
+    {
+     "word": " Keep",
+     "start": 132.82,
+     "end": 133.66,
+     "probability": 0.7023673057556152
+    },
+    {
+     "word": " a",
+     "start": 133.66,
+     "end": 133.86,
+     "probability": 0.9682779312133789
+    },
+    {
+     "word": " human",
+     "start": 133.86,
+     "end": 134.16,
+     "probability": 0.9915875792503357
+    },
+    {
+     "word": " in",
+     "start": 134.16,
+     "end": 134.6,
+     "probability": 0.9958648681640625
+    },
+    {
+     "word": " the",
+     "start": 134.6,
+     "end": 134.72,
+     "probability": 0.9972524046897888
+    },
+    {
+     "word": " loop,",
+     "start": 134.72,
+     "end": 135.34,
+     "probability": 0.9926571249961853
+    },
+    {
+     "word": " a",
+     "start": 135.42,
+     "end": 135.66,
+     "probability": 0.4289271831512451
+    },
+    {
+     "word": " hand",
+     "start": 135.66,
+     "end": 136.04,
+     "probability": 0.9930912256240845
+    },
+    {
+     "word": " on",
+     "start": 136.04,
+     "end": 136.4,
+     "probability": 0.9975243210792542
+    },
+    {
+     "word": " the",
+     "start": 136.4,
+     "end": 136.58,
+     "probability": 0.986514151096344
+    },
+    {
+     "word": " wheel",
+     "start": 136.58,
+     "end": 137.04,
+     "probability": 0.989346444606781
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "seek": 11430,
+   "start": 137.04,
+   "end": 139.86,
+   "text": " So we don't have to act for real",
+   "tokens": [
+    51521,
+    407,
+    321,
+    500,
+    380,
+    362,
+    281,
+    605,
+    337,
+    957,
+    51673
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.4048357944862515,
+   "compression_ratio": 1.2941176470588236,
+   "no_speech_prob": 0.7587874531745911,
+   "words": [
+    {
+     "word": " So",
+     "start": 137.04,
+     "end": 137.54,
+     "probability": 0.34690141677856445
+    },
+    {
+     "word": " we",
+     "start": 137.54,
+     "end": 137.8,
+     "probability": 0.9815381765365601
+    },
+    {
+     "word": " don't",
+     "start": 137.8,
+     "end": 138.28,
+     "probability": 0.9642344117164612
+    },
+    {
+     "word": " have",
+     "start": 138.28,
+     "end": 138.36,
+     "probability": 0.22708898782730103
+    },
+    {
+     "word": " to",
+     "start": 138.36,
+     "end": 138.46,
+     "probability": 0.527793288230896
+    },
+    {
+     "word": " act",
+     "start": 138.46,
+     "end": 139.02,
+     "probability": 0.6339089870452881
+    },
+    {
+     "word": " for",
+     "start": 139.02,
+     "end": 139.38,
+     "probability": 0.9653562307357788
+    },
+    {
+     "word": " real",
+     "start": 139.38,
+     "end": 139.86,
+     "probability": 0.9954978227615356
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "seek": 13986,
+   "start": 141.34,
+   "end": 147.2,
+   "text": " Ben RSI, Ben RSI",
+   "tokens": [
+    50365,
+    3964,
+    497,
+    20262,
+    11,
+    3964,
+    497,
+    20262,
+    50757
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2692205565316336,
+   "compression_ratio": 1.2197802197802199,
+   "no_speech_prob": 0.742419421672821,
+   "words": [
+    {
+     "word": " Ben",
+     "start": 141.34,
+     "end": 142.38,
+     "probability": 0.057098936289548874
+    },
+    {
+     "word": " RSI,",
+     "start": 142.38,
+     "end": 143.42,
+     "probability": 0.9042569100856781
+    },
+    {
+     "word": " Ben",
+     "start": 143.96,
+     "end": 145.64,
+     "probability": 0.9754683375358582
+    },
+    {
+     "word": " RSI",
+     "start": 145.64,
+     "end": 147.2,
+     "probability": 0.9987214803695679
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "seek": 13986,
+   "start": 147.70000000000002,
+   "end": 152.22,
+   "text": " You can cure a disease, you can still get rich",
+   "tokens": [
+    50757,
+    509,
+    393,
+    13698,
+    257,
+    4752,
+    11,
+    291,
+    393,
+    920,
+    483,
+    4593,
+    50999
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2692205565316336,
+   "compression_ratio": 1.2197802197802199,
+   "no_speech_prob": 0.742419421672821,
+   "words": [
+    {
+     "word": " You",
+     "start": 147.70000000000002,
+     "end": 148.68,
+     "probability": 0.2438708245754242
+    },
+    {
+     "word": " can",
+     "start": 148.68,
+     "end": 149.2,
+     "probability": 0.9946382641792297
+    },
+    {
+     "word": " cure",
+     "start": 149.2,
+     "end": 149.56,
+     "probability": 0.9976745247840881
+    },
+    {
+     "word": " a",
+     "start": 149.56,
+     "end": 149.78,
+     "probability": 0.6128768920898438
+    },
+    {
+     "word": " disease,",
+     "start": 149.78,
+     "end": 150.1,
+     "probability": 0.9953551292419434
+    },
+    {
+     "word": " you",
+     "start": 150.52,
+     "end": 150.84,
+     "probability": 0.9377673268318176
+    },
+    {
+     "word": " can",
+     "start": 150.84,
+     "end": 151.1,
+     "probability": 0.997401237487793
+    },
+    {
+     "word": " still",
+     "start": 151.1,
+     "end": 151.36,
+     "probability": 0.9980800151824951
+    },
+    {
+     "word": " get",
+     "start": 151.36,
+     "end": 151.82,
+     "probability": 0.9981368780136108
+    },
+    {
+     "word": " rich",
+     "start": 151.82,
+     "end": 152.22,
+     "probability": 0.9989625215530396
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "seek": 13986,
+   "start": 152.22,
+   "end": 154.88,
+   "text": " Just don't lose the off switch",
+   "tokens": [
+    50999,
+    1449,
+    500,
+    380,
+    3624,
+    264,
+    766,
+    3679,
+    51170
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2692205565316336,
+   "compression_ratio": 1.2197802197802199,
+   "no_speech_prob": 0.742419421672821,
+   "words": [
+    {
+     "word": " Just",
+     "start": 152.22,
+     "end": 152.76,
+     "probability": 0.5371370315551758
+    },
+    {
+     "word": " don't",
+     "start": 152.76,
+     "end": 153.06,
+     "probability": 0.9952643513679504
+    },
+    {
+     "word": " lose",
+     "start": 153.06,
+     "end": 153.36,
+     "probability": 0.8559063673019409
+    },
+    {
+     "word": " the",
+     "start": 153.36,
+     "end": 153.74,
+     "probability": 0.9938080906867981
+    },
+    {
+     "word": " off",
+     "start": 153.74,
+     "end": 154.26,
+     "probability": 0.856712818145752
+    },
+    {
+     "word": " switch",
+     "start": 154.26,
+     "end": 154.88,
+     "probability": 0.8981608748435974
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "seek": 13986,
+   "start": 156.48000000000002,
+   "end": 162.36,
+   "text": " Ben RSI, Ben RSI",
+   "tokens": [
+    51170,
+    3964,
+    497,
+    20262,
+    11,
+    3964,
+    497,
+    20262,
+    51529
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2692205565316336,
+   "compression_ratio": 1.2197802197802199,
+   "no_speech_prob": 0.742419421672821,
+   "words": [
+    {
+     "word": " Ben",
+     "start": 156.48000000000002,
+     "end": 157.52,
+     "probability": 0.949295699596405
+    },
+    {
+     "word": " RSI,",
+     "start": 157.52,
+     "end": 158.56,
+     "probability": 0.9992887675762177
+    },
+    {
+     "word": " Ben",
+     "start": 159.08,
+     "end": 160.86,
+     "probability": 0.9976432919502258
+    },
+    {
+     "word": " RSI",
+     "start": 160.86,
+     "end": 162.36,
+     "probability": 0.9998712539672852
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "seek": 16236,
+   "start": 162.36,
+   "end": 169.94,
+   "text": " RSI, plan RSI, plan RSI.",
+   "tokens": [
+    50365,
+    497,
+    20262,
+    11,
+    1393,
+    497,
+    20262,
+    11,
+    1393,
+    497,
+    20262,
+    13,
+    50762
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.6870014326913017,
+   "compression_ratio": 1.0909090909090908,
+   "no_speech_prob": 0.7751340866088867,
+   "words": [
+    {
+     "word": " RSI,",
+     "start": 162.36,
+     "end": 163.04,
+     "probability": 0.5234861765056849
+    },
+    {
+     "word": " plan",
+     "start": 163.04,
+     "end": 164.74,
+     "probability": 0.12304478883743286
+    },
+    {
+     "word": " RSI,",
+     "start": 164.74,
+     "end": 166.2,
+     "probability": 0.9971046149730682
+    },
+    {
+     "word": " plan",
+     "start": 166.66,
+     "end": 168.38,
+     "probability": 0.9872915744781494
+    },
+    {
+     "word": " RSI.",
+     "start": 168.38,
+     "end": 169.94,
+     "probability": 0.9992731809616089
+    }
+   ]
+  }
+ ],
+ "language": "en"
+}
